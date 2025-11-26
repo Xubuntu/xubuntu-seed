@@ -66,7 +66,6 @@ Basic network services and Windows integration.
 
 === Themes ===
  * dmz-cursor-theme
- * gtk2-engines-pixbuf              # Required by some themes the user might install
  * xubuntu-artwork
 
 == Audio Support ==
