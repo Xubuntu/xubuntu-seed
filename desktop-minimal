@@ -16,7 +16,7 @@ Task-Seeds: desktop-common
 
 Basic network services and Windows integration.
 
- * (network-manager-gnome)          # see NetworkRoaming spec
+ * (network-manager-applet)         # see NetworkRoaming spec
 
 == GUI infrastructure ==
  * (libnotify-bin)                  # various scripts need notify-send (such as .bashrc's "alert")
